@@ -82,14 +82,38 @@ section h3 {
 }
 
 .participants-section ul {
-  margin-left: 20px;
+  margin-left: 0;
   margin-top: 8px;
+  list-style: none;
 }
 
 .participants-section li {
   margin-bottom: 5px;
   color: #0066cc;
   font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.participant-email {
+  flex: 1;
+}
+
+.delete-btn {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  font-size: 14px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-left: 10px;
+}
+
+.delete-btn:hover {
+  background-color: #b71c1c;
 }
 
 .form-group {
